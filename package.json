@@ -1,0 +1,8 @@
+{
+  "name": "tripwise-travel-booking",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Student demo: flight and hotel booking with trip tracking and administration",
+  "scripts": { "start": "node server.js", "test": "node --test tests/travel.test.js" },
+  "engines": { "node": ">=20" }
+}
